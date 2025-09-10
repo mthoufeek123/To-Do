@@ -4,7 +4,6 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>To‑Do List</title>
-  <!-- Tailwind CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,16 +16,13 @@
 <body class="min-h-screen bg-white text-slate-800">
   <div class="max-w-7xl mx-auto px-6 py-10">
     <div class="grid md:grid-cols-2 gap-10 items-center">
-      <!-- Illustration / Left side -->
       <div class="relative hidden md:flex items-center justify-center">
         <img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRzpkRig4pIHl9mKT4z5BgSgImUvq9oCf3-z_QvF1C1QhJ9ysdL" alt="To-do illustration" class="max-w-full h-auto drop-shadow-xl" height="300px" width="500px" />
       </div>
 
-      <!-- Right side: App -->
       <div class="w-full">
         <h1 class="text-4xl md:text-5xl font-bold text-center md:text-left tracking-tight">To‑Do List</h1>
 
-        <!-- Input row -->
         <div class="mt-8 flex items-center gap-3">
           <label for="task-input" class="sr-only">Enter a task</label>
           <input id="taskinput" type="text" placeholder="Enter a task…"
